@@ -972,3 +972,6 @@ main{position:relative;z-index:2}
 .about-page .path-item .yr{display:block}
 .about-page .path-item b{display:block}
 .about-page .path-item p{display:block}
+
+/* v5.9 logo image */
+.brand-mark{object-fit:cover;background:none;box-shadow:0 8px 18px -8px rgba(111,154,125,.55)}
