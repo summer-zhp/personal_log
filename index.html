@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summer 的技术博客</title>
+<meta name="description" content="Summer 的个人技术博客：AI 工程、前端工程、跨端开发与小程序实战记录。">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="site-bg" aria-hidden="true"></div>
+<div class="bg-art" aria-hidden="true"><img src="assets/img/photo/waves.webp" alt=""><span class="orb orb-a"></span><span class="orb orb-b"></span><span class="orb orb-c"></span></div>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#/">
+    <span class="brand-mark">S</span>
+    <span class="brand-text">Summer</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#/" data-nav="home">首页</a>
+    <a href="#/articles" data-nav="articles">文章</a>
+    <a href="#/archive" data-nav="archive">归档</a>
+    <a href="#/about" data-nav="about">关于</a>
+  </nav>
+  <div class="nav-actions">
+    <div class="accent-switch" title="切换主题色">
+      <button class="dot dot-cyan is-active" data-accent="cyan" aria-label="陶土红主题"></button>
+      <button class="dot dot-violet" data-accent="violet" aria-label="雾紫主题"></button>
+      <button class="dot dot-amber" data-accent="amber" aria-label="赭石主题"></button>
+    </div>
+    <a class="nav-github" href="https://github.com/summer-zhp" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">Summer</p>
+      <p class="footer-note">记录真实项目里踩过的坑、做过的取舍，和一点点向前走的证据。</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://blog.csdn.net/z001126" target="_blank" rel="noopener">CSDN 原站</a>
+      <a href="https://github.com/summer-zhp" target="_blank" rel="noopener">GitHub</a>
+      <a href="#/archive">全部归档</a>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> Summer · Summer 的技术博客</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
