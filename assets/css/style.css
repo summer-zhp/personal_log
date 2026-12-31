@@ -975,3 +975,13 @@ main{position:relative;z-index:2}
 
 /* v5.9 logo image */
 .brand-mark{object-fit:cover;background:none;box-shadow:0 8px 18px -8px rgba(111,154,125,.55)}
+
+/* v6.0 mixed fonts: serif for display, kaiti for quote, sans for body */
+:root{--serif:"Songti SC","STSong","Noto Serif SC","SimSun",Georgia,serif;
+  --kaiti:"Kaiti SC","STKaiti","KaiTi","Noto Serif SC",serif}
+.intro h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:.01em}
+.section-head h2,.featured-body h3,.article-head h1,.about-intro h3,.footer-brand{
+  font-family:var(--serif);font-weight:700;letter-spacing:.02em}
+.manifesto-quote{font-family:var(--kaiti);font-weight:700;letter-spacing:.06em}
+.article-body h2,.article-body h3{font-family:var(--serif);font-weight:700;letter-spacing:.02em}
+.collage-main figcaption{font-family:var(--kaiti);font-size:15px;letter-spacing:.12em}
