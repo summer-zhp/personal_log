@@ -273,7 +273,7 @@
       '<p class="article-summary">' + esc(p.summary) + "</p>" + meta(p) +
       '<img class="article-cover" src="' + coverSrc(p) + '" alt="' + esc(p.title) + ' 封面图">' +
       '<div class="tags" style="margin-top:18px">' + (p.tags || []).map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("") + "</div></div>" +
-      '<div class="article-layout"><article class="article-body">' + rendered.html +
+      '<div class="article-layout' + (rendered.toc.length > 2 ? "" : " no-toc") + '"><article class="article-body">' + rendered.html +
       (p.source ? '<div class="source-note">原文链接：<a href="' + esc(p.source) + '" target="_blank" rel="noopener">' + esc(p.source) + "</a></div>" : "") +
       '<div class="pager">' +
       (prev ? '<a href="#/post/' + prev.id + '"><small>上一篇 · 更早</small><b>' + esc(prev.title) + "</b></a>" : "<span></span>") +

@@ -1000,3 +1000,6 @@ main{position:relative;z-index:2}
 :root{--display:"LXGW WenKai","Kaiti SC","STKaiti","PingFang SC",serif}
 .section-head h2,.featured-body h3,.article-head h1,.about-intro h3,.footer-brand,.brand-text,
 .article-body h2,.article-body h3{font-weight:700}
+
+/* v6.3 no-toc articles centered */
+.article-layout.no-toc{grid-template-columns:minmax(0,720px)}
