@@ -985,3 +985,13 @@ main{position:relative;z-index:2}
 .manifesto-quote{font-family:var(--kaiti);font-weight:700;letter-spacing:.06em}
 .article-body h2,.article-body h3{font-family:var(--serif);font-weight:700;letter-spacing:.02em}
 .collage-main figcaption{font-family:var(--kaiti);font-size:15px;letter-spacing:.12em}
+
+/* v6.1 artistic display fonts */
+:root{--display:"ZCOOL QingKe HuangYou","PingFang SC",sans-serif;
+  --brush:"Ma Shan Zheng","Kaiti SC","STKaiti",serif}
+.section-head h2,.featured-body h3,.article-head h1,.about-intro h3,.footer-brand,.brand-text{
+  font-family:var(--display);font-weight:400;letter-spacing:.04em}
+.section-head h2{font-size:27px}
+.manifesto-quote{font-family:var(--brush);font-weight:400;letter-spacing:.1em}
+.collage-main figcaption{font-family:var(--brush);font-size:17px;letter-spacing:.14em}
+.article-body h2,.article-body h3{font-family:var(--display);font-weight:400;letter-spacing:.04em}
