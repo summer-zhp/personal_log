@@ -995,3 +995,8 @@ main{position:relative;z-index:2}
 .manifesto-quote{font-family:var(--brush);font-weight:400;letter-spacing:.1em}
 .collage-main figcaption{font-family:var(--brush);font-size:17px;letter-spacing:.14em}
 .article-body h2,.article-body h3{font-family:var(--display);font-weight:400;letter-spacing:.04em}
+
+/* v6.2 LXGW WenKai for display titles */
+:root{--display:"LXGW WenKai","Kaiti SC","STKaiti","PingFang SC",serif}
+.section-head h2,.featured-body h3,.article-head h1,.about-intro h3,.footer-brand,.brand-text,
+.article-body h2,.article-body h3{font-weight:700}
